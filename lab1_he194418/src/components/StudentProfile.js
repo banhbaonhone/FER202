@@ -2,7 +2,12 @@ function StudentProfile({student, isOnline, onToggleStatus}) {
   return (
     <div>
       <div className="header">
-        <img src={student.avatar} alt="avatar" className="avatar" />
+        <div className="avatar-box">
+          <img src={student.avatar} alt="avatar" className="avatar" />
+          <span className={isOnline ? "badge online" : "badge offline"}>
+            {isOnline ? "Online" : "Offline"}
+          </span>
+        </div>
         <div>
           <h2 className="name">{student.fullName}</h2>
           <p className="sub">Student Profile Card</p>
