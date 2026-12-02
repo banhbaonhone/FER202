@@ -14,6 +14,7 @@ function StudentProfile({student, isOnline, onToggleStatus}) {
 
       <div className="block">
         <h3>Information:</h3>
+        <p>Nhac Tuan Anh (HE194418) - class BL5_FER202 subject FER202</p>
         <p>
           <b>Class:</b> {student.className}
         </p>
