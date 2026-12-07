@@ -45,3 +45,11 @@ body {
   width: 100%;
   object-fit: cover;
 }
+
+@media (min-width: 992px) {
+  .navbar-center-nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
