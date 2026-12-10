@@ -10,12 +10,15 @@ function StudentCard({ student, isFavourite, onToggleFavourite }) {
         <div className="student-basic">
           <div className="student-id">{student.id}</div>
           <h3 className="student-name">{student.name}</h3>
+          <div className="student-major-row">
+            <span className="student-major">
+              Major: <span className="major-badge">{student.major}</span>
+            </span>
+            <span>
+              GPA: <strong>{student.gpa}</strong>
+            </span>
+          </div>
         </div>
-      </div>
-
-      <div className="student-meta">
-        <span>Major: <strong>{student.major}</strong></span>
-        <span>GPA: <strong>{student.gpa}</strong></span>
       </div>
 
       <div className="student-actions">

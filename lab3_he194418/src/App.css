@@ -236,12 +236,29 @@ body {
   font-size: 15px;
 }
 
-.student-meta {
+.student-major-row {
   display: flex;
-  justify-content: space-between;
-  margin-bottom: 12px;
+  align-items: center;
+  gap: 12px;
+  margin-top: 6px;
   font-size: 13px;
   color: #444;
+  white-space: nowrap;
+}
+
+.student-major {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.major-badge {
+  background-color: #e7f1ff;
+  color: #0d6efd;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
 }
 
 .student-actions {

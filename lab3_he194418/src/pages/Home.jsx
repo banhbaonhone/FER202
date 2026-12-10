@@ -49,7 +49,7 @@ function Home() {
           className="btn btn-primary btn-lg"
           onClick={() => navigate("/students")}
         >
-          View Student List
+          📋 View Student List
         </button>
       </div>
     </div>

@@ -55,7 +55,7 @@ function Students({ favourites, onToggleFavourite, onlyFavourites = false }) {
         <input
           type="text"
           className="search-input"
-          placeholder="Search by name"
+          placeholder=" 🔍 Search by name"
           value={search}
           onChange={handleSearchChange}
         />

@@ -14,7 +14,7 @@ function StudentDetail({ favourites, onToggleFavourite }) {
         <button
           type="button"
           className="btn btn-back"
-          onClick={() => navigate("/student")}
+          onClick={() => navigate("/students")}
         >
           ← Back to Student
         </button>
@@ -30,7 +30,7 @@ function StudentDetail({ favourites, onToggleFavourite }) {
       <button
         type="button"
         className="btn btn-back"
-        onClick={() => navigate("/student")}
+        onClick={() => navigate("/students")}
       >
         ← Back to Student
       </button>
